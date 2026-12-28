@@ -17,6 +17,7 @@
 *.cpg
 *.gpkg
 *.geojson
+*.tif
 *.kml
 *.kmz
 gadm*.json
